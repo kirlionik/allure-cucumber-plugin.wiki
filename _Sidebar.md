@@ -1,2 +1,2 @@
 * [Home](Home)
- * [Main Features](https://github.com/kirlionik/allure-cucumber-plugin/wiki#How-to)
+* [How to](https://github.com/kirlionik/allure-cucumber-plugin/wiki#how-to)
