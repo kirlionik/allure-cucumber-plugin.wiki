@@ -1,4 +1,4 @@
-For define **Severity** of Scenario you should use annotation:
+### For define **Severity** of Scenario you should use annotation:
 
 * @SeverityLevel.BLOCKER 
 * @SeverityLevel.CRITICAL
@@ -6,7 +6,7 @@ For define **Severity** of Scenario you should use annotation:
 * @SeverityLevel.MINOR
 * @SeverityLevel.TRIVIAL
 
-**Example:**
+### Example:
 ```cucumber
   @SeverityLevel.BLOCKER
   Scenario: Check sum
