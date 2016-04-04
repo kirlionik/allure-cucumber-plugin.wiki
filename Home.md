@@ -6,6 +6,12 @@ In order to get test results, you need to:
 * Add AllureReporter to CucumberOptions.
 * Execute your tests.
 
+## How to
+* Add **Severity** to your scenarios,
+* Add **Issue links** to your scenarios,
+* Add **User-story** link to your scenarios,
+* Add information about enviroment to test report.
+
 ## Maven
 See the example project: [https://github.com/kirlionik/cucumber-allure-plugin-examples](https://github.com/kirlionik/cucumber-allure-plugin-examples)
 
@@ -93,4 +99,16 @@ You need to add the following to your **pom.xml**:
             </plugin>
         </plugins>
     </build>
+```
+* Add Allure Cucumber Plugin to Cucumber options
+```java
+@RunWith(Cucumber.class)
+@CucumberOptions(
+        strict = true,
+        plugin = {
+                "com.github.kirlionik.cucumberallure.AllureReporter"
+        }
+)
+public class RunAcceptanceIT {
+}
 ```
