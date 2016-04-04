@@ -10,7 +10,6 @@ In order to get test results, you need to:
 * Add **Severity** to your scenarios,
 * Add **Issue links** to your scenarios,
 * Add **Test Case ID** link to your scenarios,
-* Add information about enviroment to test report.
 
 ## Maven
 See the example project: [https://github.com/kirlionik/cucumber-allure-plugin-examples](https://github.com/kirlionik/cucumber-allure-plugin-examples)
