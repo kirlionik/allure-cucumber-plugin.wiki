@@ -9,7 +9,7 @@ In order to get test results, you need to:
 ## How to
 * Add **Severity** to your scenarios,
 * Add **Issue links** to your scenarios,
-* Add **User-story** link to your scenarios,
+* Add **Test Case ID** link to your scenarios,
 * Add information about enviroment to test report.
 
 ## Maven
