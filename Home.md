@@ -7,9 +7,9 @@ In order to get test results, you need to:
 * Execute your tests.
 
 ## How to
-* Add **Severity** to your scenarios,
-* Add **Issue links** to your scenarios,
-* Add **Test Case ID** link to your scenarios,
+* [Add Severity](https://github.com/kirlionik/allure-cucumber-plugin/wiki/Add-Severity) to your scenarios.
+* [Add Issue links](https://github.com/kirlionik/allure-cucumber-plugin/wiki/Add-Issue-links) to your scenarios.
+* [Add Test Case ID](https://github.com/kirlionik/allure-cucumber-plugin/wiki/Add-Test-Case-ID) link to your scenarios.
 
 ## Maven
 See the example project: [https://github.com/kirlionik/cucumber-allure-plugin-examples](https://github.com/kirlionik/cucumber-allure-plugin-examples)
